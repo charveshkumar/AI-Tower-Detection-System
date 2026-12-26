@@ -1,0 +1,41 @@
+# Python virtual environment
+tower_env/
+venv/
+.venv/
+
+# Large raw/processed image dataset (815+ MB local images)
+dataset/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Vite frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+
+# Environment variables and secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+!.env.example
+!frontend/.env.example
+
+# VS Code workspace-specific files
+.vscode/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Explicitly keep trained YOLO11m weights (38.64 MB)
+!backend/models/best.pt
